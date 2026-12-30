@@ -1,0 +1,23 @@
+{
+  "name": "cny-2027-lucky-lamb",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "2027 丁未羊年「绒福小羊」一人一版拜年彩蛋页 + 本地可视化配置器",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^0.469.0",
+    "lz-string": "^1.5.0",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.7"
+  }
+}

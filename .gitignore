@@ -1,0 +1,12 @@
+# Dependencies & build output
+web/node_modules/
+web/dist/
+
+# Optional local private raw images (e.g. family/pet photos)
+assets-pack/raw/
+
+# Python & OS files
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
